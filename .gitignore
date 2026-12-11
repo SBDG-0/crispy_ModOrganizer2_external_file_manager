@@ -34,3 +34,7 @@ README.pre-*.md
 
 # Local development tools, tests, and investigation records
 /.development/
+
+# Generated release workflow output
+/release-artifacts/
+/release-build/
