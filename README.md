@@ -96,4 +96,4 @@ Licensed under the [MIT License](LICENSE). See the license file for the full ter
 
 ---
 
-made with ❤️ by SavageBulldogOG
+made with ❤️ by SavageBulldog
